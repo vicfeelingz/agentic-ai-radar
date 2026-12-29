@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 68" width="880" height="68" role="img" aria-label="Switch to Simplified Chinese">
+  <defs>
+    <linearGradient id="btnBg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9F1239"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="4" width="876" height="60" rx="14" fill="url(#btnBg)" stroke="#FDA4AF" stroke-width="2"/>
+  <text x="26" y="43" font-size="24">👉</text>
+  <text x="64" y="41" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">中文用户请点这里  ·  切换至 简体中文版（含双版本下载 &amp; 智能体自动简报指南）</text>
+  <rect x="736" y="16" width="124" height="36" rx="18" fill="#FFFFFF"/>
+  <text x="798" y="40" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="15" font-weight="800" fill="#9F1239">点击切换 ➔</text>
+</svg>
